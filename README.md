@@ -35,7 +35,7 @@ Computer Engineering senior at **Yeditepe University**, specializing in **comput
 <br/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
@@ -114,7 +114,7 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 
 <div align="center">
 
-[![passport-visa-checker](https://github-readme-stats.vercel.app/api/pin/?username=Berkin62232001&repo=passport-visa-checker&theme=radical&hide_border=true)](https://github.com/Berkin62232001/passport-visa-checker)
+[![passport-visa-checker](https://github-stats-extended.vercel.app/api/pin/?username=Berkin62232001&repo=passport-visa-checker&theme=radical&hide_border=true)](https://github.com/Berkin62232001/passport-visa-checker)
 
 </div>
 
@@ -122,10 +122,10 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Berkin62232001&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Berkin62232001&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Berkin62232001&theme=radical&hide_border=true" height="165"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Berkin62232001&layout=compact&theme=radical&hide_border=true" height="165"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Berkin62232001&layout=compact&theme=radical&hide_border=true" height="165"/>
 
 </div>
 
