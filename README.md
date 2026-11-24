@@ -108,6 +108,65 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 
 <!-- Auto-generated from my public repos by .github/workflows/update-featured.yml — do not edit by hand -->
 <!-- AUTO-FEATURED:START -->
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [passport-visa-checker](https://github.com/Berkin62232001/passport-visa-checker)
+Interactive world map showing visa requirements for 199 passports — visa-free, e-visa, and visa-required destinations at a glance.
+- JavaScript · ⭐ 1 · updated 2026-11
+- <a href="https://github.com/Berkin62232001/passport-visa-checker">Code</a> · <a href="https://berkin62232001.github.io/passport-visa-checker/">Live demo</a>
+
+`data-visualization` `interactive-map` `passport` `travel` `visa`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [kozmos-3b-simulator](https://github.com/Berkin62232001/kozmos-3b-simulator)
+Real-time WebGL2/GLSL astrophysics simulator: black-hole raymarching, tidal disruption events and 60k+ GPU particles in a single zero-build HTML file.
+- HTML · ⭐ 0 · updated 2026-11
+- <a href="https://github.com/Berkin62232001/kozmos-3b-simulator">Code</a> · <a href="https://berkin62232001.github.io/kozmos-3b-simulator/">Live demo</a>
+
+`astrophysics` `glsl` `raymarching` `threejs` `webgl2`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [data-chunker](https://github.com/Berkin62232001/data-chunker)
+File ingestion and chunking pipeline that turns PDF, DOCX, PPTX, XLSX and more into LLM-ready chunks. FastAPI + Next.js + Qdrant, one-command Docker setup.
+- Python · ⭐ 0 · updated 2026-11
+- <a href="https://github.com/Berkin62232001/data-chunker">Code</a>
+
+`document-processing` `fastapi` `llm` `qdrant` `rag`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [denizasiri-atlas](https://github.com/Berkin62232001/denizasiri-atlas)
+Interactive Turkish-language history atlas of colonial rule (1402–2026). Compare any two years side by side on the same map.
+- JavaScript · ⭐ 0 · updated 2026-11
+- <a href="https://github.com/Berkin62232001/denizasiri-atlas">Code</a>
+
+`colonialism` `data-visualization` `geospatial` `history` `interactive-map`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [pulse-calculator](https://github.com/Berkin62232001/pulse-calculator)
+Pulse: a native Android calculator with a real expression engine, live preview and expressive animation (Kotlin, Jetpack Compose)
+- Kotlin · ⭐ 0 · updated 2026-10
+- <a href="https://github.com/Berkin62232001/pulse-calculator">Code</a>
+
+`android` `bigdecimal` `calculator` `jetpack-compose` `kotlin`
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
 <!-- AUTO-FEATURED:END -->
 
 ## GitHub Stats
