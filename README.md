@@ -93,15 +93,7 @@ Computer Engineering senior at **Yeditepe University**, specializing in **comput
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🤖 Agent-Verse — AI Agent Orchestration
-Multi-agent orchestration platform with tool-using AI workflows via the Model Context Protocol.
-
-`FastAPI` `React` `MCP`
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 📚 RAG Summarization & Evaluation
 Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU evaluation; device-agnostic (CUDA/MPS/CPU).
@@ -112,11 +104,11 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 </tr>
 </table>
 
-<div align="center">
+### 🌐 Open-Source Projects
 
-[![passport-visa-checker](https://github-stats-extended.vercel.app/api/pin/?username=Berkin62232001&repo=passport-visa-checker&theme=radical&hide_border=true)](https://github.com/Berkin62232001/passport-visa-checker)
-
-</div>
+<!-- Auto-generated from my public repos by .github/workflows/update-featured.yml — do not edit by hand -->
+<!-- AUTO-FEATURED:START -->
+<!-- AUTO-FEATURED:END -->
 
 ## GitHub Stats
 
