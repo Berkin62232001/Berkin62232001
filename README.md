@@ -112,6 +112,16 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 <tr>
 <td width="50%" valign="top">
 
+### 📦 [thesis-agent-workflow](https://github.com/Berkin62232001/thesis-agent-workflow)
+Bilingual Claude Code and Codex workflow for evidence-based LaTeX thesis writing.
+- Python · ⭐ 0 · updated 2026-11
+- <a href="https://github.com/Berkin62232001/thesis-agent-workflow">Code</a>
+
+`Python`
+
+</td>
+<td width="50%" valign="top">
+
 ### 📦 [passport-visa-checker](https://github.com/Berkin62232001/passport-visa-checker)
 Interactive world map showing visa requirements for 199 passports — visa-free, e-visa, and visa-required destinations at a glance.
 - JavaScript · ⭐ 1 · updated 2026-11
@@ -120,6 +130,8 @@ Interactive world map showing visa requirements for 199 passports — visa-free,
 `data-visualization` `interactive-map` `passport` `travel` `visa`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📦 [kozmos-3b-simulator](https://github.com/Berkin62232001/kozmos-3b-simulator)
@@ -130,8 +142,6 @@ Real-time WebGL2/GLSL astrophysics simulator: black-hole raymarching, tidal disr
 `astrophysics` `glsl` `raymarching` `threejs` `webgl2`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📦 [data-chunker](https://github.com/Berkin62232001/data-chunker)
@@ -142,6 +152,8 @@ File ingestion and chunking pipeline that turns PDF, DOCX, PPTX, XLSX and more i
 `document-processing` `fastapi` `llm` `qdrant` `rag`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📦 [denizasiri-atlas](https://github.com/Berkin62232001/denizasiri-atlas)
@@ -152,8 +164,6 @@ Interactive Turkish-language history atlas of colonial rule (1402–2026). Compa
 `colonialism` `data-visualization` `geospatial` `history` `interactive-map`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📦 [pulse-calculator](https://github.com/Berkin62232001/pulse-calculator)
@@ -164,7 +174,6 @@ Pulse: a native Android calculator with a real expression engine, live preview a
 `android` `bigdecimal` `calculator` `jetpack-compose` `kotlin`
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 <!-- AUTO-FEATURED:END -->
