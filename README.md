@@ -144,18 +144,6 @@ Real-time WebGL2/GLSL astrophysics simulator: black-hole raymarching, tidal disr
 </td>
 <td width="50%" valign="top">
 
-### 📦 [data-chunker](https://github.com/Berkin62232001/data-chunker)
-File ingestion and chunking pipeline that turns PDF, DOCX, PPTX, XLSX and more into LLM-ready chunks. FastAPI + Next.js + Qdrant, one-command Docker setup.
-- Python · ⭐ 0 · updated 2026-11
-- <a href="https://github.com/Berkin62232001/data-chunker">Code</a>
-
-`document-processing` `fastapi` `llm` `qdrant` `rag`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 📦 [denizasiri-atlas](https://github.com/Berkin62232001/denizasiri-atlas)
 Interactive Turkish-language history atlas of colonial rule (1402–2026). Compare any two years side by side on the same map.
 - JavaScript · ⭐ 0 · updated 2026-11
@@ -164,6 +152,8 @@ Interactive Turkish-language history atlas of colonial rule (1402–2026). Compa
 `colonialism` `data-visualization` `geospatial` `history` `interactive-map`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📦 [pulse-calculator](https://github.com/Berkin62232001/pulse-calculator)
@@ -174,6 +164,7 @@ Pulse: a native Android calculator with a real expression engine, live preview a
 `android` `bigdecimal` `calculator` `jetpack-compose` `kotlin`
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 <!-- AUTO-FEATURED:END -->
