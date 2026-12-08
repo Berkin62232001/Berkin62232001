@@ -112,22 +112,22 @@ Retrieval-augmented generation pipeline over a literary corpus with ROUGE/BLEU e
 <tr>
 <td width="50%" valign="top">
 
+### 📦 [passport-visa-checker](https://github.com/Berkin62232001/passport-visa-checker)
+Interactive world map showing visa requirements for 199 passports — visa-free, e-visa, and visa-required destinations at a glance.
+- JavaScript · ⭐ 1 · updated 2026-12
+- <a href="https://github.com/Berkin62232001/passport-visa-checker">Code</a> · <a href="https://berkin62232001.github.io/passport-visa-checker/">Live demo</a>
+
+`data-visualization` `interactive-map` `passport` `travel` `visa`
+
+</td>
+<td width="50%" valign="top">
+
 ### 📦 [thesis-agent-workflow](https://github.com/Berkin62232001/thesis-agent-workflow)
 Bilingual Claude Code and Codex workflow for evidence-based LaTeX thesis writing.
 - Python · ⭐ 0 · updated 2026-11
 - <a href="https://github.com/Berkin62232001/thesis-agent-workflow">Code</a>
 
 `Python`
-
-</td>
-<td width="50%" valign="top">
-
-### 📦 [passport-visa-checker](https://github.com/Berkin62232001/passport-visa-checker)
-Interactive world map showing visa requirements for 199 passports — visa-free, e-visa, and visa-required destinations at a glance.
-- JavaScript · ⭐ 1 · updated 2026-11
-- <a href="https://github.com/Berkin62232001/passport-visa-checker">Code</a> · <a href="https://berkin62232001.github.io/passport-visa-checker/">Live demo</a>
-
-`data-visualization` `interactive-map` `passport` `travel` `visa`
 
 </td>
 </tr>
